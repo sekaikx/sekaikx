@@ -46,10 +46,10 @@ async function live() {
 }
 
 const THEMES = {
-  dark: { bg: '#0f1417', rule: '#26312f', ink: '#eef2ef', muted: '#93a19c',
-    langs: ['#ff4f9a', '#f5a3c7', '#7fb3d5', '#9fc7a3', '#d9c27e', '#b3a6e0'], other: '#3a4744' },
-  light: { bg: '#f3f5f1', rule: '#d6dcd6', ink: '#1e2326', muted: '#5b6460',
-    langs: ['#b0175f', '#d96b9b', '#2f6daa', '#4f8a57', '#a8862a', '#6b5bb0'], other: '#c3cbc5' }
+  dark: { bg: '#151922', rule: '#303747', ink: '#f8f8f5', muted: '#a8b2c6',
+    langs: ['#7796ff', '#60cbd9', '#9895fa', '#80cba7', '#edbd72', '#e192b7'], other: '#424d61' },
+  light: { bg: '#f8f8f5', rule: '#d8dde5', ink: '#121316', muted: '#535c6d',
+    langs: ['#1c40ec', '#148895', '#7860c5', '#338461', '#b77a24', '#a84772'], other: '#c3cbd9' }
 };
 
 const font = f => readFileSync(path.join(HERE, 'fonts', f)).toString('base64');

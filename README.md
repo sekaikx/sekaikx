@@ -1,50 +1,48 @@
-<a href="https://sekaikx.vercel.app">
+<a href="https://sekaikx.vercel.app/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="readme/header-dark.svg">
-    <img src="readme/header-light.svg" width="100%" alt="otto (@sekaikx). I write software, make games, build websites and take things apart.">
+    <source media="(prefers-color-scheme: dark)" srcset="readme/cover-dark.png">
+    <img src="readme/cover-light.png" width="100%" alt="Otto · Software developer · Visit my portfolio">
   </picture>
 </a>
 
-<p>
-  <a href="https://sekaikx.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sekaikx.vercel.app-b0175f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="mailto:sekaikx@gmail.com"><img src="https://img.shields.io/badge/Email-sekaikx@gmail.com-1e2326?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+I’m Otto. I build interactive maps, desktop tools and games. I’m open to software development roles and freelance projects.
 
-Just building things I wish existed. Desktop software, small games, websites, and sometimes taking other people’s software apart to see how it works.
+**[Portfolio](https://sekaikx.vercel.app/)** · [sekaikx@gmail.com](mailto:sekaikx@gmail.com)
 
-Taking freelance projects: desktop tools, websites, games and integrations. Details and a project brief form are on my [portfolio](https://sekaikx.vercel.app). Latest project: **Lifeline**, a resupply planner for disaster response.
+## WorldSignal
 
-## Stack
+Did an internet outage start near a recent earthquake? I built WorldSignal so you can check where and when reports overlap on one map.
 
-**Languages**<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,ts,js,py,html,css&theme=dark">
-  <img src="https://skillicons.dev/icons?i=rust,ts,js,py,html,css&theme=light" alt="Rust, TypeScript, JavaScript, Python, HTML, CSS">
-</picture>
+[**Open the live map ↗**](https://sekaikx.github.io/WorldSignal/) · [View source](https://github.com/sekaikx/WorldSignal)
 
-**Frameworks and libraries**<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,tauri,threejs,nodejs,vite,pytorch&theme=dark">
-  <img src="https://skillicons.dev/icons?i=react,tauri,threejs,nodejs,vite,pytorch&theme=light" alt="React, Tauri, Three.js, Node.js, Vite, PyTorch">
-</picture>
+<a href="https://sekaikx.github.io/WorldSignal/">
+  <img src="portfolio/assets/work/worldsignal.png" width="100%" alt="WorldSignal map with event clusters, a searchable report feed and a timeline. Open the live demo.">
+</a>
 
-**Tools**<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=godot,git,github,vercel&theme=dark">
-  <img src="https://skillicons.dev/icons?i=godot,git,github,vercel&theme=light" alt="Godot, Git, GitHub, Vercel">
-</picture>
+Pick a cluster, narrow the time window and open the original reports. The browser demo uses five public feeds. Run it locally for news, shipping routes, market data and optional AI summaries through NVIDIA NIM.
 
-## What I make
+`TypeScript` `React` `D3` `Node.js`
 
-| Software | Games | Websites | Reverse engineering |
-| --- | --- | --- | --- |
-| Desktop apps and command-line tools, mostly Rust and TypeScript. If I do a chore twice, I write the program. | Small games in Godot, from quiet places to wander around in to physics toys and strategy prototypes. | Fast, hand-made sites for my projects and for people I know, hosted on Vercel. | Pulling apps, file formats and web APIs apart to see how they really work. |
+## More projects
 
-## Activity
+**[Lifeline](https://github.com/sekaikx/lifeline)** · [View flood analysis](https://sekaikx.vercel.app/assets/lifeline/flood.webp)
+
+A desktop planner for comparing truck, drone and airdrop routes when roads flood. I trained a model on Sentinel-2 imagery to flag flooded roads and set it up to run locally.
+
+`Rust` `Tauri` `Python` `ONNX`
+
+**[ForgeSkills](https://github.com/sekaikx/ForgeSkills)** · [See render comparisons](https://github.com/sekaikx/ForgeSkills/blob/main/docs/TEST_RESULTS.md)
+
+I wrote 28 workflows that guide AI agents through building game assets in Blender, rendering them and comparing the results against a reference.
+
+`Blender` `Game development` `AI agents`
+
+<details>
+<summary>GitHub activity</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="readme/stats-dark.svg">
-  <img src="readme/stats-light.svg" width="100%" alt="GitHub stats for sekaikx">
+  <img src="readme/stats-light.svg" width="100%" alt="GitHub activity and language breakdown for sekaikx">
 </picture>
 
 <picture>
@@ -52,4 +50,4 @@ Taking freelance projects: desktop tools, websites, games and integrations. Deta
   <img src="https://raw.githubusercontent.com/sekaikx/sekaikx/output/snake-light.svg" width="100%" alt="A snake eating my contribution graph">
 </picture>
 
-<sub>Header and stats are drawn by <a href=".github/profile">.github/profile</a> and refreshed every day by a GitHub Action.</sub>
+</details>

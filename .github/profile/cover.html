@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Otto · GitHub cover</title>
+<style>
+  /* Capture the 1200 × 370 canvas at 1.5x in both color schemes. */
+  @font-face {
+    font-family: Inter;
+    src: url(../../portfolio/assets/inter.woff2) format("woff2");
+    font-weight: 100 900;
+  }
+  body {
+    --blue: #1c40ec;
+    margin: 0;
+    background: #f8f8f5;
+    color: #121316;
+    font-family: Inter, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #151922; color: #f8f8f5; --blue: #7796ff; }
+  }
+  main {
+    width: 1200px;
+    height: 370px;
+    overflow: hidden;
+    position: relative;
+  }
+  header {
+    position: absolute;
+    top: 39px;
+    left: 58px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 42px;
+    font-weight: 690;
+    letter-spacing: -.065em;
+  }
+  svg { fill: none; stroke: var(--blue); stroke-width: 3.8; width: 55px; }
+  h1 {
+    margin: 0;
+    position: absolute;
+    left: 55px;
+    bottom: 54px;
+    font-size: 111px;
+    font-weight: 620;
+    line-height: .94;
+    letter-spacing: -.075em;
+  }
+  span { color: var(--blue); }
+  img { position: absolute; width: 368px; right: 115px; top: -10px; }
+</style>
+<main>
+  <header>
+    <svg viewBox="0 0 48 32" aria-hidden="true">
+      <ellipse cx="17" cy="16" rx="10" ry="15" transform="rotate(35 17 16)"/>
+      <ellipse cx="31" cy="16" rx="10" ry="15" transform="rotate(35 31 16)"/>
+    </svg>
+    otto
+  </header>
+  <h1>Software<br>developer<span>.</span></h1>
+  <img src="../../portfolio/assets/trefoil.png" alt="">
+</main>
+</html>
