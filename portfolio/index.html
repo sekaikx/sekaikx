@@ -3,24 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>otto · desktop tools, websites and games, built to order</title>
-  <meta name="description" content="otto (sekaikx) is an independent developer building desktop tools, websites, games and integrations, delivered with the full source. Send a project brief.">
+  <title>Otto · Software developer</title>
+  <meta name="description" content="Explore WorldSignal, Lifeline and ForgeSkills by Otto (sekaikx), an independent software developer building maps, desktop tools and games.">
   <link rel="canonical" href="https://sekaikx.vercel.app/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sekaikx.vercel.app/">
-  <meta property="og:title" content="otto · desktop tools, websites and games, built to order">
-  <meta property="og:description" content="Independent developer. Desktop tools, websites, games and integrations, delivered with the full source.">
-  <meta property="og:image" content="https://sekaikx.vercel.app/assets/og.jpg">
+  <meta property="og:title" content="Otto · Software developer">
+  <meta property="og:description" content="Interactive maps, desktop software and game development tools by Otto. Explore the demos, code and project notes.">
+  <meta property="og:image" content="https://sekaikx.vercel.app/assets/otto.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#0b0c0e">
-  <meta name="color-scheme" content="dark">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="assets/css/site.css">
+  <meta name="theme-color" content="#f8f8f5">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+  <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css?v=2">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"otto","alternateName":"sekaikx","url":"https://sekaikx.vercel.app/","email":"mailto:sekaikx@gmail.com","sameAs":["https://github.com/sekaikx"],"jobTitle":"Independent software developer"}
   </script>
@@ -28,35 +26,83 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="loop" viewBox="0 0 48 32"><ellipse cx="17" cy="16" rx="10" ry="15" transform="rotate(35 17 16)"/><ellipse cx="31" cy="16" rx="10" ry="15" transform="rotate(35 31 16)"/></symbol>
+  </svg>
   <header class="nav">
     <div class="wrap nav__inner">
-      <a class="nav__name" href="#main" translate="no">otto</a>
-      <nav aria-label="Sections">
-        <a href="#services">Services</a>
+      <a class="brand" href="#main" translate="no"><svg aria-hidden="true"><use href="#loop"/></svg>otto</a>
+      <nav id="sections" aria-label="Sections">
         <a href="#work">Work</a>
+        <a href="#services">Services</a>
         <a href="#process">Process</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <a class="btn btn--small" href="#contact">Send a brief</a>
+      <button class="menu" aria-controls="sections" aria-expanded="false" hidden>Menu</button>
+      <a class="contact-link" href="#contact">Get in touch <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
   </header>
-
   <main id="main">
     <section class="hero wrap" aria-labelledby="hero-title">
-      <h1 id="hero-title">I build desktop tools, websites and games, then hand you the source.</h1>
-      <p class="hero__lede">I’m otto, an independent developer. My latest project is <a href="#work">Lifeline</a>, a desktop planner that compares truck, drone and airdrop deliveries on real terrain. Send a short brief and I’ll reply with questions or a first plan.</p>
-      <p class="hero__actions">
-        <a class="btn btn--primary" href="#contact">Send a project brief</a>
-        <a class="btn" href="https://github.com/sekaikx">View my GitHub</a>
-      </p>
-      <p class="hero__note">Taking freelance projects. Or email <a href="mailto:sekaikx@gmail.com">sekaikx@gmail.com</a> directly.</p>
+      <div class="intro">
+        <p class="availability"><i></i>Available for work</p>
+        <h1 id="hero-title">Software<br>developer<span>.</span></h1>
+        <p class="lede">I’m Otto. I build interactive maps, desktop tools and games with TypeScript, Rust and Godot.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#work">Explore work <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="plain" href="https://github.com/sekaikx">GitHub <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <figure class="art">
+        <div class="stage">
+          <img src="assets/trefoil.png" width="960" height="960" alt="A ribbed cobalt trefoil rendered in WebGL.">
+          <canvas class="sculpture" tabindex="0" aria-label="Interactive sculpture. Drag or use arrow keys to rotate."></canvas>
+        </div>
+        <figcaption class="controls">
+          <button data-step="-1" aria-label="Previous shape"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <span aria-live="polite" class="form-label">01 / Trefoil</span>
+          <button data-step="1" aria-label="Next shape"><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button class="play" aria-label="Pause rotation"><svg viewBox="0 0 16 16"><path d="M5 3v10m6-10v10"/><path d="M4 2l9 6-9 6Z"/></svg></button>
+        </figcaption>
+      </figure>
     </section>
-
-    <figure class="hero__shot wrap">
-      <img src="assets/lifeline/plan.webp" width="1600" height="1000" fetchpriority="high"
-           alt="Lifeline planning seven deliveries around Gorkha, Nepal: truck routes, a drone flight and an airdrop on real terrain, with a fleet timeline and the plan summary.">
-      <figcaption>Lifeline planning seven deliveries around Gorkha, Nepal. Screenshot from the app.</figcaption>
-    </figure>
+    <section class="wrap work" id="work" aria-labelledby="work-title">
+      <div class="section-title"><h2 id="work-title">Selected work</h2><a class="plain" href="https://github.com/sekaikx?tab=repositories">All repositories <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      <article class="project">
+        <div class="project-copy">
+          <span class="project-id">01 / Web application</span>
+          <h3>WorldSignal</h3>
+          <p>I wanted a way to check what’s happening in a country without juggling ten tabs. WorldSignal puts news, hazards, shipping data and market reports on one map.</p>
+          <p>Open a cluster, compare the original sources and export a brief. The browser demo uses five feeds. The full version adds five more and optional NVIDIA summaries.</p>
+          <p class="tools">TypeScript · React · D3 · Node.js</p>
+          <div class="actions"><a class="btn btn--primary" href="https://sekaikx.github.io/WorldSignal/">Try the map <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a><a class="plain" href="https://github.com/sekaikx/WorldSignal">Source <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+        </div>
+        <a class="shot signal" href="https://sekaikx.github.io/WorldSignal/" aria-label="Open the WorldSignal demo">
+          <img src="assets/work/worldsignal.png" width="1440" height="900" alt="WorldSignal showing event clusters above a timeline with a searchable report feed.">
+        </a>
+      </article>
+      <article class="project">
+        <div class="project-copy">
+          <span class="project-id">02 / Desktop software</span><h3>Lifeline</h3>
+          <p>When flooding cuts off a road, how else can supplies reach a village? I built a planner that compares truck, drone and airdrop routes using terrain, roads and wind forecasts.</p>
+          <p>It also runs a model I trained to identify flooded roads in Sentinel-2 satellite imagery.</p>
+          <details class="results"><summary>Model evaluation</summary><p>On held-out scenes, the model scored 0.86 intersection over union for flooded areas. The standard water index scored 0.73.</p></details>
+          <p class="tools">Rust · Tauri · Python · ONNX</p>
+          <div class="actions"><a class="plain" href="https://github.com/sekaikx/lifeline">Source <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a><a class="plain" href="assets/lifeline/flood.webp">Flood analysis <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+        </div>
+        <a class="shot lifeline" href="https://github.com/sekaikx/lifeline" aria-label="Explore Lifeline on GitHub"><img src="assets/lifeline/plan.webp" width="1600" height="1000" loading="lazy" alt="Lifeline comparing seven deliveries around Gorkha, Nepal."></a>
+      </article>
+      <article class="project">
+        <div class="project-copy">
+          <span class="project-id">03 / Game development</span><h3>ForgeSkills</h3>
+          <p>How do you tell whether an AI agent actually improved a scene? I wrote 28 skills that guide agents through building, rendering and comparing game assets against a reference.</p>
+          <p class="tools">Blender · Game art · AI workflows</p>
+          <a class="plain" href="https://github.com/sekaikx/ForgeSkills">Explore the skills <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <a class="shot forge" href="https://github.com/sekaikx/ForgeSkills/blob/main/docs/TEST_RESULTS.md" aria-label="See the ForgeSkills test results"><img src="assets/work/forge.png" width="1610" height="500" loading="lazy" alt="Two low-poly campfire scenes from a ForgeSkills comparison."></a>
+      </article>
+    </section>
 
     <section class="section" id="services" aria-labelledby="services-title">
       <div class="wrap split">
@@ -90,7 +136,7 @@
             <dt>Reverse engineering and integrations</dt>
             <dd>
               <p>Reading undocumented file formats and APIs, then writing the converter or connector you need.</p>
-              <p class="stack">Whatever the target was built with</p>
+              <p class="stack">API integration · File conversion</p>
             </dd>
           </div>
           <div class="row">
@@ -101,51 +147,6 @@
             </dd>
           </div>
         </dl>
-      </div>
-    </section>
-
-    <section class="section" id="work" aria-labelledby="work-title">
-      <div class="wrap">
-        <h2 id="work-title">Work</h2>
-
-        <article class="case">
-          <header class="case__head">
-            <h3 translate="no">Lifeline</h3>
-            <p class="muted">Desktop app · Rust, Tauri, ONNX · <a href="https://github.com/sekaikx/lifeline">Source on GitHub</a></p>
-          </header>
-          <div class="case__body">
-            <div class="case__text">
-              <p>After a flood or an earthquake, planners have to decide how to reach villages the roads no longer serve. Lifeline loads real terrain, roads and the wind forecast for any area, compares truck, drone and airdrop for every request, and writes a schedule a planner can check line by line.</p>
-              <p>It also finds flooded roads in Sentinel-2 satellite images with a small model I trained, which runs on the laptop through ONNX.</p>
-            </div>
-            <dl class="figures">
-              <div><dt>&lt;&nbsp;1&nbsp;s</dt><dd>to plan the seven-delivery Gorkha scenario</dd></div>
-              <div><dt>0.86</dt><dd>flood IoU on held-out scenes, against 0.73 for the standard water index</dd></div>
-              <div><dt>76</dt><dd>tests checking the physics against exact solutions</dd></div>
-            </dl>
-          </div>
-          <figure class="case__shot">
-            <img src="assets/lifeline/flood.webp" width="1600" height="1000" loading="lazy" decoding="async"
-                 alt="Lifeline's flood check on Dadu, Pakistan: newly flooded land is marked and the roads crossing it are closed.">
-            <figcaption>The flood check on Dadu, Pakistan, September 2022. Newly flooded land closes the roads that cross it and the plan is recomputed.</figcaption>
-          </figure>
-        </article>
-
-        <div class="more">
-          <article class="more__item">
-            <img src="assets/work/profile-header.svg" width="1200" height="360" loading="lazy" decoding="async" alt="The generated header on the sekaikx GitHub profile: the name otto over contour lines.">
-            <div>
-              <h3>A GitHub profile that redraws itself</h3>
-              <p class="muted">Python and Node scripts render the header and stats as SVG. A scheduled GitHub Action refreshes them every day. <a href="https://github.com/sekaikx/sekaikx/tree/main/.github/profile">See the scripts</a></p>
-            </div>
-          </article>
-          <article class="more__item more__item--text">
-            <div>
-              <h3>This site</h3>
-              <p class="muted">One static HTML page with a small stylesheet and script, deployed on Vercel without a build step. <a href="https://github.com/sekaikx/sekaikx/tree/main/portfolio">See the source</a></p>
-            </div>
-          </article>
-        </div>
       </div>
     </section>
 
@@ -206,8 +207,8 @@
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap split">
         <div class="split__side">
-          <h2 id="contact-title">Send a project brief</h2>
-          <p class="muted">A few sentences are enough. Rough ideas are fine.</p>
+          <h2 id="contact-title">Let’s talk</h2>
+          <p class="muted">Hiring for a software role? Email me directly. For freelance work, send a short brief.</p>
           <p class="contact__mail"><a href="mailto:sekaikx@gmail.com?subject=Project%20enquiry">sekaikx@gmail.com</a></p>
         </div>
 
@@ -248,12 +249,13 @@
 
   <footer class="footer">
     <div class="wrap footer__inner">
-      <p>otto (sekaikx)</p>
+      <p>Otto · @sekaikx</p>
       <p><a href="https://github.com/sekaikx">GitHub</a> · <a href="mailto:sekaikx@gmail.com">Email</a></p>
     </div>
   </footer>
 
   <script src="assets/data/contributions.js"></script>
-  <script src="assets/js/site.js"></script>
+  <script src="assets/js/site.js?v=2"></script>
+  <script src="assets/js/sculpture.js"></script>
 </body>
 </html>
