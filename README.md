@@ -1,7 +1,9 @@
 <a href="https://sekaikx.vercel.app/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="readme/cover-dark.png">
-    <img src="readme/cover-light.png" width="100%" alt="Otto · Software developer · Visit my portfolio">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="readme/cover-dark.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="readme/cover-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="readme/motion-dark.svg">
+    <img src="readme/motion-light.svg" width="100%" alt="Otto · I build live maps, desktop apps, games and AI tools · Visit my portfolio">
   </picture>
 </a>
 
@@ -45,9 +47,9 @@ I wrote 28 workflows that guide AI agents through building game assets in Blende
   <img src="readme/stats-light.svg" width="100%" alt="GitHub activity and language breakdown for sekaikx">
 </picture>
 
+</details>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sekaikx/sekaikx/output/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/sekaikx/sekaikx/output/snake-light.svg" width="100%" alt="A snake eating my contribution graph">
 </picture>
-
-</details>
